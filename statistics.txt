@@ -1,0 +1,5 @@
+Symbol count: 139
+Line count: 0
+Vowel count: 43
+Consonant count: 50
+Digit count: 4
